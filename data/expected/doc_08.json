@@ -1,0 +1,42 @@
+{
+  "supplier": "Fictive Dye Works (Sample)",
+  "invoice_number": "INV-2056",
+  "date": "2026-10-08",
+  "currency": "PKR",
+  "line_items": [
+    {
+      "description": "Sequin trim roll",
+      "quantity": 2,
+      "unit_price": 1100,
+      "amount": 2200
+    },
+    {
+      "description": "Cotton lining (metre)",
+      "quantity": 5,
+      "unit_price": 300,
+      "amount": 1500
+    },
+    {
+      "description": "Lawn fabric (metre)",
+      "quantity": 19,
+      "unit_price": 650,
+      "amount": 12350
+    },
+    {
+      "description": "Garment bags (pack)",
+      "quantity": 4,
+      "unit_price": 400,
+      "amount": 1600
+    },
+    {
+      "description": "Zip 9 inch",
+      "quantity": 19,
+      "unit_price": 45,
+      "amount": 855
+    }
+  ],
+  "subtotal": 18505,
+  "tax": 925.25,
+  "total": 19430.25,
+  "field_issues": {}
+}

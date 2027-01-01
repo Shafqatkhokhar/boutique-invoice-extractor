@@ -1,0 +1,30 @@
+{
+  "supplier": "Mockline Laces (Sample)",
+  "invoice_number": "INV-2112",
+  "date": "2026-09-01",
+  "currency": "PKR",
+  "line_items": [
+    {
+      "description": "Zip 9 inch",
+      "quantity": 18,
+      "unit_price": 45,
+      "amount": 810
+    },
+    {
+      "description": "Cotton lining (metre)",
+      "quantity": 6,
+      "unit_price": 300,
+      "amount": 1800
+    },
+    {
+      "description": "Sequin trim roll",
+      "quantity": 3,
+      "unit_price": 1100,
+      "amount": 3300
+    }
+  ],
+  "subtotal": 5910,
+  "tax": 295.5,
+  "total": 6205.5,
+  "field_issues": {}
+}

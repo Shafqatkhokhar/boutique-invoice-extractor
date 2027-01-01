@@ -1,0 +1,20 @@
+{
+  "supplier": "Fictive Dye Works (Sample)",
+  "invoice_number": "ORD-2182",
+  "date": "2026-04-28",
+  "currency": "PKR",
+  "line_items": [
+    {
+      "description": "Sequin trim roll",
+      "quantity": 9,
+      "unit_price": 1100,
+      "amount": 9900
+    }
+  ],
+  "subtotal": 9900,
+  "tax": 495.0,
+  "total": 11395.0,
+  "field_issues": {
+    "total": "inconsistent"
+  }
+}

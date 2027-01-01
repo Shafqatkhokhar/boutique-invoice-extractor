@@ -1,0 +1,38 @@
+{
+  "supplier": "Examplia Fabrics (Sample)",
+  "invoice_number": "SB-2035",
+  "date": null,
+  "currency": "PKR",
+  "line_items": [
+    {
+      "description": "Zip 9 inch",
+      "quantity": 10,
+      "unit_price": 45,
+      "amount": 450
+    },
+    {
+      "description": "Garment bags (pack)",
+      "quantity": 12,
+      "unit_price": 400,
+      "amount": 4800
+    },
+    {
+      "description": "Embroidery lace (metre)",
+      "quantity": 18,
+      "unit_price": 180,
+      "amount": 3240
+    },
+    {
+      "description": "Cotton lining (metre)",
+      "quantity": 6,
+      "unit_price": 300,
+      "amount": 1800
+    }
+  ],
+  "subtotal": 10290,
+  "tax": 514.5,
+  "total": 10804.5,
+  "field_issues": {
+    "date": "missing"
+  }
+}

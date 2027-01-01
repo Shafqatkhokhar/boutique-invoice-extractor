@@ -1,0 +1,26 @@
+{
+  "supplier": "Demo Thread House (Sample)",
+  "invoice_number": "SB-2063",
+  "date": "2026-05-06",
+  "currency": "PKR",
+  "line_items": [
+    {
+      "description": "Lawn fabric (metre)",
+      "quantity": 3,
+      "unit_price": 650,
+      "amount": 1950
+    },
+    {
+      "description": "Sequin trim roll",
+      "quantity": 17,
+      "unit_price": 1100,
+      "amount": 18700
+    }
+  ],
+  "subtotal": 20650,
+  "tax": 1032.5,
+  "total": null,
+  "field_issues": {
+    "total": "unreadable"
+  }
+}

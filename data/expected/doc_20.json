@@ -1,0 +1,18 @@
+{
+  "supplier": "Testweave Textiles (Sample)",
+  "invoice_number": "INV-2140",
+  "date": "2026-06-05",
+  "currency": "PKR",
+  "line_items": [
+    {
+      "description": "Lawn fabric (metre)",
+      "quantity": 15,
+      "unit_price": 650,
+      "amount": 9750
+    }
+  ],
+  "subtotal": 9750,
+  "tax": 487.5,
+  "total": 10237.5,
+  "field_issues": {}
+}

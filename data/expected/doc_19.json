@@ -1,0 +1,18 @@
+{
+  "supplier": "Demo Thread House (Sample)",
+  "invoice_number": "ORD-2133",
+  "date": "2026-11-13",
+  "currency": "PKR",
+  "line_items": [
+    {
+      "description": "Cotton lining (metre)",
+      "quantity": 7,
+      "unit_price": 300,
+      "amount": 2100
+    }
+  ],
+  "subtotal": 2100,
+  "tax": 0.0,
+  "total": 2100.0,
+  "field_issues": {}
+}

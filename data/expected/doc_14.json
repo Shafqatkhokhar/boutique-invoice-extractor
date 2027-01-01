@@ -1,0 +1,42 @@
+{
+  "supplier": "Mockline Laces (Sample)",
+  "invoice_number": "ORD-2098",
+  "date": "2026-08-06",
+  "currency": "PKR",
+  "line_items": [
+    {
+      "description": "Lawn fabric (metre)",
+      "quantity": 14,
+      "unit_price": 650,
+      "amount": 9100
+    },
+    {
+      "description": "Pearl buttons (pack)",
+      "quantity": 20,
+      "unit_price": 250,
+      "amount": 5000
+    },
+    {
+      "description": "Silk thread spool",
+      "quantity": 20,
+      "unit_price": 120,
+      "amount": 2400
+    },
+    {
+      "description": "Garment bags (pack)",
+      "quantity": 6,
+      "unit_price": 400,
+      "amount": 2400
+    },
+    {
+      "description": "Sequin trim roll",
+      "quantity": 15,
+      "unit_price": 1100,
+      "amount": 16500
+    }
+  ],
+  "subtotal": 35400,
+  "tax": 6372.0,
+  "total": 41772.0,
+  "field_issues": {}
+}

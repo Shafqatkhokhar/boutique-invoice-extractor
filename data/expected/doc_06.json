@@ -1,0 +1,30 @@
+{
+  "supplier": "Fictive Dye Works (Sample)",
+  "invoice_number": "INV-2042",
+  "date": "2026-04-22",
+  "currency": "PKR",
+  "line_items": [
+    {
+      "description": "Lawn fabric (metre)",
+      "quantity": 1,
+      "unit_price": 650,
+      "amount": 650
+    },
+    {
+      "description": "Pearl buttons (pack)",
+      "quantity": 7,
+      "unit_price": 250,
+      "amount": 1750
+    },
+    {
+      "description": "Sequin trim roll",
+      "quantity": 19,
+      "unit_price": 1100,
+      "amount": 20900
+    }
+  ],
+  "subtotal": 23300,
+  "tax": 1165.0,
+  "total": 24465.0,
+  "field_issues": {}
+}

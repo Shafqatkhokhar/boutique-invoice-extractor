@@ -1,0 +1,20 @@
+{
+  "supplier": "Fictive Dye Works (Sample)",
+  "invoice_number": "SB-2105",
+  "date": "2026-07-29",
+  "currency": "PKR",
+  "line_items": [
+    {
+      "description": "Embroidery lace (metre)",
+      "quantity": 16,
+      "unit_price": 180,
+      "amount": 2880
+    }
+  ],
+  "subtotal": 2880,
+  "tax": 518.4,
+  "total": 3498.4,
+  "field_issues": {
+    "total": "inconsistent"
+  }
+}
