@@ -2,6 +2,14 @@
 
 **All documents in this repository are generated sample data.** The suppliers, items, numbers and prices are invented. No real supplier is named and nothing here is a real invoice.
 
+Reads boutique invoices and order forms and writes one JSON file per document, with `null` and a reason where a value is not available.
+
+| Part | Status |
+|---|---|
+| Sample set and JSON schema (Task 1) | Done |
+| Extraction with a refusal rule (Task 2) | Done |
+| Accuracy of every extracted value | Not yet measured |
+
 ## Task 1: sample set and JSON contract
 
 ```
@@ -80,3 +88,47 @@ This creates 30 documents in `data/documents` (20 PDFs, 10 PNG images) and 30 ma
   }
 }
 ```
+
+## Task 2: extraction with a refusal rule
+
+Text is read with `pypdf` (PDFs) or Tesseract OCR (images), then sent with the schema to `openai/gpt-oss-20b` on Groq. The prompt is in `prompt.txt`.
+
+### Setup
+
+1. `pip install -r requirements.txt`
+2. Images need Tesseract OCR installed. On Windows use the installer linked from https://github.com/UB-Mannheim/tesseract/wiki and keep the default folder.
+3. Set a free Groq key (PowerShell): `$env:GROQ_API_KEY="your-key"`. Never commit it. To use a local Ollama model instead, add `--provider local`.
+
+### Run
+
+```
+python extract.py data/documents
+python extract.py bad_inputs --out results_bad
+python -m pytest -q
+```
+
+Results are written to `results/`, one JSON file per document. Every document is logged to `logs/calls.jsonl` with the time, the input sent to the model, its output and any error. A file that cannot be read is logged with no input, because no call is made.
+
+### Refusal rule
+
+- A value that is not available is `null`, marked `missing` or `unreadable`, with a short reason.
+- The code decides which: if the field's label is printed it is `unreadable`, otherwise `missing`. The supplier has no label, so the model's answer is used.
+- Code checks every supplier, invoice number, date and money field against the document text. A value that cannot be found there is removed.
+- A printed total that does not equal subtotal + tax is kept and marked `inconsistent`.
+- Empty, damaged or blank files and model errors give `"status": "failed"` and the run carries on.
+
+### Results on the sample set (1 January 2027)
+
+- All 30 documents gave a result, and the three files in `bad_inputs` failed cleanly.
+- The first full run caught 9 of the 10 problem documents. It missed the missing subtotal on `doc_30` and wrongly reported a printed supplier as missing on `doc_29`.
+- After fixing both, exactly the 10 problem documents were flagged.
+- This counts flagged problems only. It does not show that every extracted value is correct.
+
+### Limits
+
+- The text check confirms a value appears in the document, not that it is in the right field.
+- Line items are not checked against the text.
+- A value is only accepted if a known label is printed (English labels such as `Total` or `Bill No.`). Other wordings would be reported as missing.
+- The rules and prompt were adjusted using the sample set, so results on it are likely better than on new documents.
+- OCR can misread images, and the model can confuse `missing` with `unreadable`.
+- PDF text is read from the text layer, so a stain drawn over existing text is not seen and the hidden value would be extracted.
