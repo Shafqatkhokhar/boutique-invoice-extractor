@@ -1,0 +1,41 @@
+{
+  "document": "doc_13.pdf",
+  "status": "ok",
+  "data": {
+    "supplier": "Placeholder Buttons Co (Sample)",
+    "invoice_number": "INV-2091",
+    "date": "2026-11-26",
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Embroidery lace (metre)",
+        "quantity": 1,
+        "unit_price": 180,
+        "amount": 180
+      },
+      {
+        "description": "Silk thread spool",
+        "quantity": 13,
+        "unit_price": 120,
+        "amount": 1560
+      },
+      {
+        "description": "Garment bags (pack)",
+        "quantity": 2,
+        "unit_price": 400,
+        "amount": 800
+      },
+      {
+        "description": "Zip 9 inch",
+        "quantity": 13,
+        "unit_price": 45,
+        "amount": 585
+      }
+    ],
+    "subtotal": 3125,
+    "tax": 0,
+    "total": 3125,
+    "field_issues": {}
+  },
+  "reasons": {}
+}

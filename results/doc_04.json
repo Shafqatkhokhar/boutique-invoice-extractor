@@ -1,0 +1,41 @@
+{
+  "document": "doc_04.pdf",
+  "status": "ok",
+  "data": {
+    "supplier": "Examplia Fabrics (Sample)",
+    "invoice_number": "SB-2028",
+    "date": "2026-05-05",
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Chiffon dupatta",
+        "quantity": 11,
+        "unit_price": 900,
+        "amount": 9900
+      },
+      {
+        "description": "Pearl buttons (pack)",
+        "quantity": 2,
+        "unit_price": 250,
+        "amount": 500
+      },
+      {
+        "description": "Zip 9 inch",
+        "quantity": 5,
+        "unit_price": 45,
+        "amount": 225
+      },
+      {
+        "description": "Garment bags (pack)",
+        "quantity": 20,
+        "unit_price": 400,
+        "amount": 8000
+      }
+    ],
+    "subtotal": 18625,
+    "tax": 931.25,
+    "total": 19556.25,
+    "field_issues": {}
+  },
+  "reasons": {}
+}

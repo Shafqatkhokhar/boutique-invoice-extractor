@@ -1,0 +1,27 @@
+{
+  "document": "doc_30.png",
+  "status": "ok",
+  "data": {
+    "supplier": "Fictive Dye Works (Sample)",
+    "invoice_number": "INV-2210",
+    "date": "2026-08-24",
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Zip.9 inch",
+        "quantity": 20,
+        "unit_price": 45,
+        "amount": 900
+      }
+    ],
+    "subtotal": null,
+    "tax": 0,
+    "total": 900,
+    "field_issues": {
+      "subtotal": "missing"
+    }
+  },
+  "reasons": {
+    "subtotal": "no label for this field on the document, so the model's value was removed"
+  }
+}

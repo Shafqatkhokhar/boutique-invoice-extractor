@@ -1,0 +1,47 @@
+{
+  "document": "doc_02.pdf",
+  "status": "ok",
+  "data": {
+    "supplier": "Mockline Laces (Sample)",
+    "invoice_number": "SB-2014",
+    "date": "2026-01-29",
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Zip 9 inch",
+        "quantity": 16,
+        "unit_price": 45,
+        "amount": 720
+      },
+      {
+        "description": "Pearl buttons (pack)",
+        "quantity": 5,
+        "unit_price": 250,
+        "amount": 1250
+      },
+      {
+        "description": "Chiffon dupatta",
+        "quantity": 19,
+        "unit_price": 900,
+        "amount": 17100
+      },
+      {
+        "description": "Garment bags (pack)",
+        "quantity": 20,
+        "unit_price": 400,
+        "amount": 8000
+      },
+      {
+        "description": "Silk thread spool",
+        "quantity": 3,
+        "unit_price": 120,
+        "amount": 360
+      }
+    ],
+    "subtotal": 27430,
+    "tax": 4937.4,
+    "total": 32367.4,
+    "field_issues": {}
+  },
+  "reasons": {}
+}

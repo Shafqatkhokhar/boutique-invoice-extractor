@@ -117,12 +117,14 @@ Results are written to `results/`, one JSON file per document. Every document is
 - A printed total that does not equal subtotal + tax is kept and marked `inconsistent`.
 - Empty, damaged or blank files and model errors give `"status": "failed"` and the run carries on.
 
-### Results on the sample set (1 January 2027)
+### Results (2 January 2027)
 
-- All 30 documents gave a result, and the three files in `bad_inputs` failed cleanly.
-- The first full run caught 9 of the 10 problem documents. It missed the missing subtotal on `doc_30` and wrongly reported a printed supplier as missing on `doc_29`.
-- After fixing both, exactly the 10 problem documents were flagged.
-- This counts flagged problems only. It does not show that every extracted value is correct.
+- All 30 documents gave a result. Supplier, invoice number, date, subtotal, tax and total matched the expected files for all 30. Line items were not checked.
+- Exactly the 10 problem documents were flagged.
+- The three files in `bad_inputs` failed cleanly with a logged error.
+- An earlier run caught 9 of the 10 problem documents, missing the subtotal on `doc_30` and wrongly flagging the supplier on `doc_29`. The rules and prompt were fixed after that.
+
+Saved output is in `results/`, `results_bad/` and `results_extra/`, and the call log is `logs/calls.jsonl`.
 
 ### Limits
 
@@ -132,3 +134,30 @@ Results are written to `results/`, one JSON file per document. Every document is
 - The rules and prompt were adjusted using the sample set, so results on it are likely better than on new documents.
 - OCR can misread images, and the model can confuse `missing` with `unreadable`.
 - PDF text is read from the text layer, so a stain drawn over existing text is not seen and the hidden value would be extracted.
+
+## Labels the extractor recognises
+
+A value is only accepted if one of these labels is printed (capital letters do not matter). Otherwise it is returned as `null`, marked `missing`, even if the document shows it under other wording.
+
+| Field | Labels |
+|---|---|
+| invoice_number | `No:`, `Ref #`, `Bill No` |
+| date | `Date`, `Dated` |
+| subtotal | `Subtotal`, `Sub total` |
+| tax | `Tax`, `GST` |
+| total | `Total`, `Amount due` |
+
+The supplier needs no label. For example, `Invoice Number`, `Issued on` and `Amount Payable` are not recognised.
+
+## Extra invoices with different wording
+
+```
+python make_extra.py
+python extract.py extra_inputs --out results_extra
+```
+
+| File | What it tests | Result |
+|---|---|---|
+| `extra_1` | Values under unfamiliar labels | Invoice number, date, subtotal and total came back `null` although printed. Tax is absent and `null` |
+| `extra_2` | No invoice number or tax | Both `null`, other fields read |
+| `extra_3` | No date | Date `null`, other fields read |

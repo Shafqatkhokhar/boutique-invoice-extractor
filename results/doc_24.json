@@ -1,0 +1,27 @@
+{
+  "document": "doc_24.png",
+  "status": "ok",
+  "data": {
+    "supplier": "Testweave Textiles (Sample)",
+    "invoice_number": null,
+    "date": "2026-08-20",
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Sequin trim roll",
+        "quantity": 13,
+        "unit_price": 1100,
+        "amount": 14300
+      }
+    ],
+    "subtotal": 14300,
+    "tax": 715,
+    "total": 15015,
+    "field_issues": {
+      "invoice_number": "unreadable"
+    }
+  },
+  "reasons": {
+    "invoice_number": "label found but the value cannot be read"
+  }
+}

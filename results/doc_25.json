@@ -1,0 +1,29 @@
+{
+  "document": "doc_25.pdf",
+  "status": "ok",
+  "data": {
+    "supplier": "Fictive Dye Works (Sample)",
+    "invoice_number": "SB-2175",
+    "date": "2026-05-12",
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Lawn fabric (metre)",
+        "quantity": 7,
+        "unit_price": 650,
+        "amount": 4550
+      },
+      {
+        "description": "Garment bags (pack)",
+        "quantity": 12,
+        "unit_price": 400,
+        "amount": 4800
+      }
+    ],
+    "subtotal": 9350,
+    "tax": 0,
+    "total": 9350,
+    "field_issues": {}
+  },
+  "reasons": {}
+}

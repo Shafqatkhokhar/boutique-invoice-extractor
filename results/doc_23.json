@@ -1,0 +1,41 @@
+{
+  "document": "doc_23.pdf",
+  "status": "ok",
+  "data": {
+    "supplier": "Placeholder Buttons Co (Sample)",
+    "invoice_number": "ORD-2161",
+    "date": "2026-08-05",
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Sequin trim roll",
+        "quantity": 10,
+        "unit_price": 1100,
+        "amount": 11000
+      },
+      {
+        "description": "Garment bags (pack)",
+        "quantity": 1,
+        "unit_price": 400,
+        "amount": 400
+      },
+      {
+        "description": "Chiffon dupatta",
+        "quantity": 14,
+        "unit_price": 900,
+        "amount": 12600
+      },
+      {
+        "description": "Pearl buttons (pack)",
+        "quantity": 12,
+        "unit_price": 250,
+        "amount": 3000
+      }
+    ],
+    "subtotal": 27000,
+    "tax": 1350,
+    "total": 28350,
+    "field_issues": {}
+  },
+  "reasons": {}
+}

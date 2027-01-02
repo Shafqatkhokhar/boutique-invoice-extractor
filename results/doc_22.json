@@ -1,0 +1,33 @@
+{
+  "document": "doc_22.pdf",
+  "status": "ok",
+  "data": {
+    "supplier": "Fictive Dye Works (Sample)",
+    "invoice_number": "SB-2154",
+    "date": null,
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Zip 9 inch",
+        "quantity": 3,
+        "unit_price": 45,
+        "amount": 135
+      },
+      {
+        "description": "Cotton lining (metre)",
+        "quantity": 13,
+        "unit_price": 300,
+        "amount": 3900
+      }
+    ],
+    "subtotal": 4035,
+    "tax": 726.3,
+    "total": 4761.3,
+    "field_issues": {
+      "date": "unreadable"
+    }
+  },
+  "reasons": {
+    "date": "label found but the value cannot be read"
+  }
+}

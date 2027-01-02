@@ -1,0 +1,6 @@
+{
+  "document": "corrupt.png",
+  "status": "failed",
+  "error": "UnreadableFile: cannot open file: UnidentifiedImageError: cannot identify image file 'bad_inputs\\\\corrupt.png'",
+  "data": null
+}

@@ -1,0 +1,47 @@
+{
+  "document": "doc_21.png",
+  "status": "ok",
+  "data": {
+    "supplier": "Examplia Fabrics (Sample)",
+    "invoice_number": "INV-2147",
+    "date": "2026-08-26",
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Garment bags (pack)",
+        "quantity": 18,
+        "unit_price": 400,
+        "amount": 7200
+      },
+      {
+        "description": "Silk thread spool",
+        "quantity": 14,
+        "unit_price": 120,
+        "amount": 1680
+      },
+      {
+        "description": "Embroidery lace (metre)",
+        "quantity": 20,
+        "unit_price": 180,
+        "amount": 3600
+      },
+      {
+        "description": "Chiffon dupatta",
+        "quantity": 14,
+        "unit_price": 900,
+        "amount": 12600
+      },
+      {
+        "description": "Sequin trim roll",
+        "quantity": 14,
+        "unit_price": 1100,
+        "amount": 15400
+      }
+    ],
+    "subtotal": 40480,
+    "tax": 2024,
+    "total": 42504,
+    "field_issues": {}
+  },
+  "reasons": {}
+}

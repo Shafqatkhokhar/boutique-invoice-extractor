@@ -1,0 +1,27 @@
+{
+  "document": "extra_3.pdf",
+  "status": "ok",
+  "data": {
+    "supplier": "Demoville Embroidery (Sample)",
+    "invoice_number": "778",
+    "date": null,
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Motif patch",
+        "quantity": 20,
+        "unit_price": 50,
+        "amount": 1000
+      }
+    ],
+    "subtotal": 1000,
+    "tax": 180,
+    "total": 1180,
+    "field_issues": {
+      "date": "missing"
+    }
+  },
+  "reasons": {
+    "date": "not found on the document"
+  }
+}

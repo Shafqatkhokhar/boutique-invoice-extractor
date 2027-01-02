@@ -1,0 +1,45 @@
+{
+  "document": "doc_03.png",
+  "status": "ok",
+  "data": {
+    "supplier": "Examplia Fabrics (Sample)",
+    "invoice_number": null,
+    "date": "2026-06-25",
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Garment bags (pack)",
+        "quantity": 15,
+        "unit_price": 400,
+        "amount": 6000
+      },
+      {
+        "description": "Cotton lining (metre)",
+        "quantity": 15,
+        "unit_price": 300,
+        "amount": 4500
+      },
+      {
+        "description": "Chiffon dupatta",
+        "quantity": 18,
+        "unit_price": 900,
+        "amount": 16200
+      },
+      {
+        "description": "Sequin trim roll",
+        "quantity": 15,
+        "unit_price": 1100,
+        "amount": 16500
+      }
+    ],
+    "subtotal": 43200,
+    "tax": 2160,
+    "total": 45360,
+    "field_issues": {
+      "invoice_number": "missing"
+    }
+  },
+  "reasons": {
+    "invoice_number": "not found on the document"
+  }
+}

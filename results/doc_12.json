@@ -1,0 +1,35 @@
+{
+  "document": "doc_12.png",
+  "status": "ok",
+  "data": {
+    "supplier": "Placeholder Buttons Co (Sample)",
+    "invoice_number": "SB-2084",
+    "date": "2026-08-14",
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Silk thread spool",
+        "quantity": 7,
+        "unit_price": 120,
+        "amount": 840
+      },
+      {
+        "description": "Garment bags (pack)",
+        "quantity": 20,
+        "unit_price": 400,
+        "amount": 8000
+      },
+      {
+        "description": "Pearl buttons (pack)",
+        "quantity": 1,
+        "unit_price": 250,
+        "amount": 250
+      }
+    ],
+    "subtotal": 9090.0,
+    "tax": 454.5,
+    "total": 9544.5,
+    "field_issues": {}
+  },
+  "reasons": {}
+}

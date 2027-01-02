@@ -1,0 +1,39 @@
+{
+  "document": "doc_11.pdf",
+  "status": "ok",
+  "data": {
+    "supplier": "Mockline Laces (Sample)",
+    "invoice_number": "SB-2077",
+    "date": "2026-05-17",
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Embroidery lace (metre)",
+        "quantity": 6,
+        "unit_price": 180,
+        "amount": 1080
+      },
+      {
+        "description": "Lawn fabric (metre)",
+        "quantity": 15,
+        "unit_price": 650,
+        "amount": 9750
+      },
+      {
+        "description": "Pearl buttons (pack)",
+        "quantity": 13,
+        "unit_price": 250,
+        "amount": 3250
+      }
+    ],
+    "subtotal": 14080.0,
+    "tax": null,
+    "total": 16614.4,
+    "field_issues": {
+      "tax": "missing"
+    }
+  },
+  "reasons": {
+    "tax": "not found on the document"
+  }
+}

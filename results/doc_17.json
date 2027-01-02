@@ -1,0 +1,45 @@
+{
+  "document": "doc_17.pdf",
+  "status": "ok",
+  "data": {
+    "supplier": null,
+    "invoice_number": "SB-2119",
+    "date": "2026-05-30",
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Zip 9 inch",
+        "quantity": 12,
+        "unit_price": 45,
+        "amount": 540
+      },
+      {
+        "description": "Pearl buttons (pack)",
+        "quantity": 10,
+        "unit_price": 250,
+        "amount": 2500
+      },
+      {
+        "description": "Garment bags (pack)",
+        "quantity": 4,
+        "unit_price": 400,
+        "amount": 1600
+      },
+      {
+        "description": "Lawn fabric (metre)",
+        "quantity": 10,
+        "unit_price": 650,
+        "amount": 6500
+      }
+    ],
+    "subtotal": 11140.0,
+    "tax": 557.0,
+    "total": 11697.0,
+    "field_issues": {
+      "supplier": "missing"
+    }
+  },
+  "reasons": {
+    "supplier": "not found on the document"
+  }
+}

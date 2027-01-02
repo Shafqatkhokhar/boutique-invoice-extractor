@@ -1,0 +1,29 @@
+{
+  "document": "extra_2.pdf",
+  "status": "ok",
+  "data": {
+    "supplier": "Mockford Tailoring Supplies (Sample)",
+    "invoice_number": null,
+    "date": "2026-04-12",
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Lining cloth",
+        "quantity": 10,
+        "unit_price": 300,
+        "amount": 3000
+      }
+    ],
+    "subtotal": 3000,
+    "tax": null,
+    "total": 3000,
+    "field_issues": {
+      "invoice_number": "missing",
+      "tax": "missing"
+    }
+  },
+  "reasons": {
+    "invoice_number": "not found on the document",
+    "tax": "not found on the document"
+  }
+}

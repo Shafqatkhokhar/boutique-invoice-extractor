@@ -1,0 +1,41 @@
+{
+  "document": "doc_18.png",
+  "status": "ok",
+  "data": {
+    "supplier": "Fictive Dye Works (Sample)",
+    "invoice_number": "SB-2126",
+    "date": "2026-08-03",
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Zip 9inch",
+        "quantity": 19,
+        "unit_price": 45,
+        "amount": 855
+      },
+      {
+        "description": "Chiffon dupatta",
+        "quantity": 11,
+        "unit_price": 900,
+        "amount": 9900
+      },
+      {
+        "description": "Cotton lining (metre)",
+        "quantity": 8,
+        "unit_price": 300,
+        "amount": 2400
+      },
+      {
+        "description": "Sequin trim roll",
+        "quantity": 6,
+        "unit_price": 1100,
+        "amount": 6600
+      }
+    ],
+    "subtotal": 19755,
+    "tax": 3555.9,
+    "total": 23310.9,
+    "field_issues": {}
+  },
+  "reasons": {}
+}

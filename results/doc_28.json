@@ -1,0 +1,41 @@
+{
+  "document": "doc_28.pdf",
+  "status": "ok",
+  "data": {
+    "supplier": "Examplia Fabrics (Sample)",
+    "invoice_number": "INV-2196",
+    "date": "2026-03-03",
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Zip 9 inch",
+        "quantity": 15,
+        "unit_price": 45,
+        "amount": 675
+      },
+      {
+        "description": "Embroidery lace (metre)",
+        "quantity": 12,
+        "unit_price": 180,
+        "amount": 2160
+      },
+      {
+        "description": "Garment bags (pack)",
+        "quantity": 18,
+        "unit_price": 400,
+        "amount": 7200
+      },
+      {
+        "description": "Chiffon dupatta",
+        "quantity": 13,
+        "unit_price": 900,
+        "amount": 11700
+      }
+    ],
+    "subtotal": 21735,
+    "tax": 0,
+    "total": 21735,
+    "field_issues": {}
+  },
+  "reasons": {}
+}

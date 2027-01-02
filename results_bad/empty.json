@@ -1,0 +1,6 @@
+{
+  "document": "empty.pdf",
+  "status": "failed",
+  "error": "UnreadableFile: file is empty",
+  "data": null
+}

@@ -1,0 +1,35 @@
+{
+  "document": "extra_1.pdf",
+  "status": "ok",
+  "data": {
+    "supplier": "Sampleton Trims (Sample)",
+    "invoice_number": null,
+    "date": null,
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Ribbon roll",
+        "quantity": 4,
+        "unit_price": 600,
+        "amount": 2400
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "total": null,
+    "field_issues": {
+      "tax": "missing",
+      "invoice_number": "missing",
+      "date": "missing",
+      "subtotal": "missing",
+      "total": "missing"
+    }
+  },
+  "reasons": {
+    "invoice_number": "no label for this field on the document, so the model's value was removed",
+    "date": "no label for this field on the document, so the model's value was removed",
+    "subtotal": "no label for this field on the document, so the model's value was removed",
+    "total": "no label for this field on the document, so the model's value was removed",
+    "tax": "not found on the document"
+  }
+}

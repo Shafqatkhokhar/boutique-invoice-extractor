@@ -1,0 +1,53 @@
+{
+  "document": "doc_10.pdf",
+  "status": "ok",
+  "data": {
+    "supplier": "Placeholder Buttons Co (Sample)",
+    "invoice_number": "SB-2070",
+    "date": "2026-03-20",
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Pearl buttons (pack)",
+        "quantity": 5,
+        "unit_price": 250,
+        "amount": 1250
+      },
+      {
+        "description": "Chiffon dupatta",
+        "quantity": 14,
+        "unit_price": 900,
+        "amount": 12600
+      },
+      {
+        "description": "Garment bags (pack)",
+        "quantity": 7,
+        "unit_price": 400,
+        "amount": 2800
+      },
+      {
+        "description": "Zip 9 inch",
+        "quantity": 4,
+        "unit_price": 45,
+        "amount": 180
+      },
+      {
+        "description": "Cotton lining (metre)",
+        "quantity": 17,
+        "unit_price": 300,
+        "amount": 5100
+      },
+      {
+        "description": "Sequin trim roll",
+        "quantity": 17,
+        "unit_price": 1100,
+        "amount": 18700
+      }
+    ],
+    "subtotal": 40630,
+    "tax": 2031.5,
+    "total": 42661.5,
+    "field_issues": {}
+  },
+  "reasons": {}
+}

@@ -1,0 +1,23 @@
+{
+  "document": "doc_07.pdf",
+  "status": "ok",
+  "data": {
+    "supplier": "Fictive Dye Works (Sample)",
+    "invoice_number": "INV-2049",
+    "date": "2026-04-30",
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Silk thread spool",
+        "quantity": 10,
+        "unit_price": 120,
+        "amount": 1200
+      }
+    ],
+    "subtotal": 1200,
+    "tax": 216,
+    "total": 1416,
+    "field_issues": {}
+  },
+  "reasons": {}
+}
