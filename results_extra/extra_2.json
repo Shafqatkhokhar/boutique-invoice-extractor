@@ -1,6 +1,6 @@
 {
   "document": "extra_2.pdf",
-  "status": "ok",
+  "status": "needs-review",
   "data": {
     "supplier": "Mockford Tailoring Supplies (Sample)",
     "invoice_number": null,
@@ -25,5 +25,9 @@
   "reasons": {
     "invoice_number": "not found on the document",
     "tax": "not found on the document"
-  }
+  },
+  "review_reasons": [
+    "Invoice number was not found on the document.",
+    "Tax was not found on the document."
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "document": "doc_11.pdf",
-  "status": "ok",
+  "status": "needs-review",
   "data": {
     "supplier": "Mockline Laces (Sample)",
     "invoice_number": "SB-2077",
@@ -35,5 +35,8 @@
   },
   "reasons": {
     "tax": "not found on the document"
-  }
+  },
+  "review_reasons": [
+    "Tax was not found on the document."
+  ]
 }

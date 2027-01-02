@@ -1,6 +1,6 @@
 {
   "document": "doc_17.pdf",
-  "status": "ok",
+  "status": "needs-review",
   "data": {
     "supplier": null,
     "invoice_number": "SB-2119",
@@ -41,5 +41,8 @@
   },
   "reasons": {
     "supplier": "not found on the document"
-  }
+  },
+  "review_reasons": [
+    "Supplier was not found on the document."
+  ]
 }

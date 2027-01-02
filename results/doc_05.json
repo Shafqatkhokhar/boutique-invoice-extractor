@@ -1,6 +1,6 @@
 {
   "document": "doc_05.pdf",
-  "status": "ok",
+  "status": "needs-review",
   "data": {
     "supplier": "Examplia Fabrics (Sample)",
     "invoice_number": "SB-2035",
@@ -41,5 +41,8 @@
   },
   "reasons": {
     "date": "not found on the document"
-  }
+  },
+  "review_reasons": [
+    "Date was not found on the document."
+  ]
 }

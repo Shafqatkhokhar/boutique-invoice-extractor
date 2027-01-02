@@ -1,6 +1,6 @@
 {
   "document": "doc_26.pdf",
-  "status": "ok",
+  "status": "needs-review",
   "data": {
     "supplier": "Fictive Dye Works (Sample)",
     "invoice_number": "ORD-2182",
@@ -23,5 +23,8 @@
   },
   "reasons": {
     "total": "printed total does not equal subtotal + tax"
-  }
+  },
+  "review_reasons": [
+    "Subtotal plus tax is 10,395.00, but the total is 11,395.00."
+  ]
 }

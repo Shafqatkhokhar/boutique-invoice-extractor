@@ -1,6 +1,6 @@
 {
   "document": "extra_3.pdf",
-  "status": "ok",
+  "status": "needs-review",
   "data": {
     "supplier": "Demoville Embroidery (Sample)",
     "invoice_number": "778",
@@ -23,5 +23,8 @@
   },
   "reasons": {
     "date": "not found on the document"
-  }
+  },
+  "review_reasons": [
+    "Date was not found on the document."
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "document": "doc_03.png",
-  "status": "ok",
+  "status": "needs-review",
   "data": {
     "supplier": "Examplia Fabrics (Sample)",
     "invoice_number": null,
@@ -41,5 +41,8 @@
   },
   "reasons": {
     "invoice_number": "not found on the document"
-  }
+  },
+  "review_reasons": [
+    "Invoice number was not found on the document."
+  ]
 }

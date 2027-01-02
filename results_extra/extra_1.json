@@ -1,6 +1,6 @@
 {
   "document": "extra_1.pdf",
-  "status": "ok",
+  "status": "needs-review",
   "data": {
     "supplier": "Sampleton Trims (Sample)",
     "invoice_number": null,
@@ -31,5 +31,12 @@
     "subtotal": "no label for this field on the document, so the model's value was removed",
     "total": "no label for this field on the document, so the model's value was removed",
     "tax": "not found on the document"
-  }
+  },
+  "review_reasons": [
+    "Invoice number was not found on the document.",
+    "Date was not found on the document.",
+    "Subtotal was not found on the document.",
+    "Tax was not found on the document.",
+    "Total was not found on the document."
+  ]
 }

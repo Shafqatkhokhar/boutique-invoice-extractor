@@ -1,6 +1,6 @@
 {
   "document": "doc_24.png",
-  "status": "ok",
+  "status": "needs-review",
   "data": {
     "supplier": "Testweave Textiles (Sample)",
     "invoice_number": null,
@@ -23,5 +23,8 @@
   },
   "reasons": {
     "invoice_number": "label found but the value cannot be read"
-  }
+  },
+  "review_reasons": [
+    "Invoice number cannot be read."
+  ]
 }

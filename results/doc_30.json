@@ -1,6 +1,6 @@
 {
   "document": "doc_30.png",
-  "status": "ok",
+  "status": "needs-review",
   "data": {
     "supplier": "Fictive Dye Works (Sample)",
     "invoice_number": "INV-2210",
@@ -23,5 +23,8 @@
   },
   "reasons": {
     "subtotal": "no label for this field on the document, so the model's value was removed"
-  }
+  },
+  "review_reasons": [
+    "Subtotal was not found on the document."
+  ]
 }

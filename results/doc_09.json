@@ -1,6 +1,6 @@
 {
   "document": "doc_09.png",
-  "status": "ok",
+  "status": "needs-review",
   "data": {
     "supplier": "Demo Thread House (Sample)",
     "invoice_number": "SB-2063",
@@ -29,5 +29,8 @@
   },
   "reasons": {
     "total": "label found but the value cannot be read"
-  }
+  },
+  "review_reasons": [
+    "Total cannot be read."
+  ]
 }

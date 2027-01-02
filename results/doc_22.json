@@ -1,6 +1,6 @@
 {
   "document": "doc_22.pdf",
-  "status": "ok",
+  "status": "needs-review",
   "data": {
     "supplier": "Fictive Dye Works (Sample)",
     "invoice_number": "SB-2154",
@@ -29,5 +29,8 @@
   },
   "reasons": {
     "date": "label found but the value cannot be read"
-  }
+  },
+  "review_reasons": [
+    "Date cannot be read."
+  ]
 }
