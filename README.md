@@ -161,3 +161,24 @@ python extract.py extra_inputs --out results_extra
 | `extra_1` | Values under unfamiliar labels | Invoice number, date, subtotal and total came back `null` although printed. Tax is absent and `null` |
 | `extra_2` | No invoice number or tax | Both `null`, other fields read |
 | `extra_3` | No date | Date `null`, other fields read |
+
+## Task 3: validation before saving
+
+`extract.py` runs the rules in `validate.py` before it saves each result. Every extracted invoice gets `"status": "ok"` or `"needs-review"`, with `review_reasons` in plain English. Files that could not be read stay `failed`.
+
+To re-check saved results without calling the model: `python validate.py results`
+
+Rules:
+
+- Supplier, invoice number, date, subtotal, tax and total must be present.
+- The date must be a real date and not in the future.
+- Subtotal, tax and total must not be negative.
+- There must be line items, and quantity x unit price must equal each line amount.
+- Line amounts must add up to the subtotal.
+- Subtotal plus tax must equal the total.
+
+Tests: `python -m pytest -q`
+
+### Flag, do not auto-correct
+
+A mismatch shows that something is wrong, not which number is wrong. Changing a value could lead staff to pay an amount that is not on the invoice. The cost is that a person must check each flagged invoice. Full note: [DECISION.md](DECISION.md).

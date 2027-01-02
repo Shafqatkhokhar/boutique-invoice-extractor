@@ -8,13 +8,14 @@ import json
 import os
 import re
 import time
-from datetime import date, datetime
+from datetime import datetime
 from pathlib import Path
 
 import requests
 from jsonschema import ValidationError, validate
 
 from textract import UnreadableFile, get_text
+from validate import apply as validate_result
 
 HERE = Path(__file__).resolve().parent
 SCHEMA = json.loads((HERE / "schema.json").read_text(encoding="utf-8"))
@@ -73,9 +74,10 @@ def in_text(field, value, text):
         numbers = [float(n.replace(",", "")) for n in re.findall(r"\d[\d,]*(?:\.\d+)?", text)]
         return any(abs(n - value) < 0.005 for n in numbers)
     if field == "date":
-        d = date.fromisoformat(value)
+        # not date(): an impossible date such as 30 February must reach the validator and be flagged
+        year, _, day = (int(n) for n in value.split("-"))
         digits = [int(n) for n in re.findall(r"\d+", text)]
-        return d.day in digits and (d.year in digits or d.year % 100 in digits)
+        return day in digits and (year in digits or year % 100 in digits)
     return squash(value) in squash(text)
 
 
@@ -133,7 +135,7 @@ def process(doc, provider, log_path):
         log(log_path, document=doc.name, input=prompt, output=reply, error=error)
         return {"document": doc.name, "status": "failed", "error": error, "data": None}
     log(log_path, document=doc.name, input=prompt, output=reply, error=None)
-    return {"document": doc.name, "status": "ok", "data": data, "reasons": reasons}
+    return validate_result({"document": doc.name, "status": "ok", "data": data, "reasons": reasons})
 
 
 def main():
@@ -155,7 +157,7 @@ def main():
         (args.out / f"{doc.stem}.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
         failed += result["status"] == "failed"
         print(f"{doc.name:<16} {result['status']} {result.get('error') or result['reasons'] or ''}")
-        if args.provider == "groq" and result["status"] == "ok":
+        if args.provider == "groq" and result["status"] != "failed":
             time.sleep(7)  # stay under the free requests-per-minute limit
     print(f"\n{len(docs) - failed} ok, {failed} failed. Results in {args.out}, log in {args.log}")
 
